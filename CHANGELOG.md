@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8.2](https://github.com/equinor/dm-job/compare/v1.8.1...v1.8.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* remove Poetry from the prod image and update vulnerable dependen… ([84c1657](https://github.com/equinor/dm-job/commit/84c1657455c706260cf7124e3fd52a6b2cb91191))
+* remove Poetry from the prod image and update vulnerable dependencies ([e91c449](https://github.com/equinor/dm-job/commit/e91c449430494656d215cb6d4b5bdeb1984fa1e9))
+
 ## [1.8.1](https://github.com/equinor/dm-job/compare/v1.8.0...v1.8.1) (2026-10-02)
 
 
